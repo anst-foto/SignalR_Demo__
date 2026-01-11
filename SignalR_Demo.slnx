@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SignalR_Demo.ConsoleClient/SignalR_Demo.ConsoleClient.csproj" />
+  <Project Path="SignalR_Demo.CoreLib/SignalR_Demo.CoreLib.csproj" />
+  <Project Path="SignalR_Demo.Server/SignalR_Demo.Server.csproj" />
+</Solution>
